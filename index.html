@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Heroic Swing</title>
+<style>
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1d130d; color: #f6e7c8; font: 18px/1.5 system-ui, sans-serif; text-align: center; }
+a { color: #ffc65c; }
+</style>
+</head>
+<body>
+<p id="texte">Ouverture du site...</p>
+<script>
+const adresse = "";
+const texte = document.getElementById("texte");
+if (adresse) {
+  texte.innerHTML = `<a href="${adresse}">Ouvrir Heroic Swing</a>`;
+  location.replace(adresse);
+} else {
+  texte.textContent = "Le site est éteint pour le moment. Demande à Hakan de l'allumer.";
+}
+</script>
+</body>
+</html>
